@@ -36,7 +36,7 @@ blocks:
         icon: 🏛️
         description: Організаційна структура (інформація готується)
       - title: Ліцензований обсяг та фактична кількість осіб
-        url: https://drive.google.com/drive/folders/1TQfIb_nb4rtFS3y8agpumRTyH8JCGy7f?usp=sharing
+        url: https://drive.google.com/file/d/1Gz23l4bzXHoaUy_WdXPC9u1zxN_wL6rt/view?usp=sharing
         icon: 📈
         description: Дані про контингент учнів
       - title: Умови доступності закладу освіти для навчання осіб з ООП
@@ -44,7 +44,7 @@ blocks:
         icon: ♿
         description: Інклюзивність та доступність
       - title: Результати моніторингу якості освіти
-        url: https://drive.google.com/file/d/1Yde8JT73eApzSvxU89t9KNB76Q8W0ozF/view?usp=sharing
+        url: https://drive.google.com/file/d/12l2XG-YKf7az46KxL3c7OgT_870ELZ7h/view?usp=sharing
         icon: 📉
         description: Аналіз показників якості навчання
       - title: Річний звіт про діяльність закладу освіти
