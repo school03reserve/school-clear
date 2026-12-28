@@ -20,6 +20,7 @@ blocks:
     text: 📋 Форми підвищення кваліфікації
     level: h3
     align: left
+    color: default
   - type: simple_text
     body: >
       <ul style="list-style:none; padding:0;">
@@ -33,7 +34,7 @@ blocks:
     category_title: 📋 Документи та плани
     documents:
       - title: План підвищення кваліфікації на поточний рік
-        url: "#"
+        url: https://drive.google.com/file/d/1t4C6_DOb_NuMFJHsYwRIr_toVati5g9w/view?usp=sharing
         icon: 📅
         description: Затверджений план (оновлюється щороку)
       - title: Звіт про підвищення кваліфікації
