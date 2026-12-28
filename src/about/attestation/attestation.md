@@ -167,15 +167,10 @@ blocks:
       географії;</li><li>Демчук Ярослав Михайлович – учитель
       географії;</li><li>Маркович Наталія Георгіївна – учитель української мови
       і літератури;</li><li>Шведенко Владислав Григорович – учитель
-      інформатики.</li></ul><p style="margin-top: 0; margin-bottom:
-      16px;"><strong style="color: #0056b3;">2.1.</strong> Визначити строки
-      проведення позачергової атестації педагогічних працівників <strong>з
-      21.12.2026 р. по 01.04.2027 р.</strong></p><p style="margin-top: 0;
-      margin-bottom: 8px;"><strong style="color: #0056b3;">3.1.</strong> Внести
-      зміни до графіка засідань атестаційної комісії:</p><ul style="margin-top:
-      0; margin-bottom: 0; padding-left: 20px;"><li>ІV засідання –
-      <strong>22.01.2027 р.</strong></li><li>V засідання – <strong>01.04.2027
-      р.</strong></li></ul></div></div>'
+      інформатики.</li></ul><p style="margin-top: 0; margin-bottom: 0;"><strong
+      style="color: #0056b3;">2.1.</strong> Визначити строки проведення
+      позачергової атестації педагогічних працівників <strong>з 21.12.2026 р. по
+      01.04.2027 р.</strong></p></div></div>'
   - type: document_links
     category_title: 📋 Протоколи та документи
     documents:
