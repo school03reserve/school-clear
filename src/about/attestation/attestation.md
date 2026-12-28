@@ -27,6 +27,7 @@ blocks:
 
 
 
+
         
       </div>
   - type: alert_block
@@ -137,6 +138,44 @@ blocks:
       #0056b3;">3.4.</strong> Визначити адресу електронної пошти для подання
       документів педагогічними працівниками (у разі подання в електронній
       формі): <strong>school3-lubny@ukr.net</strong></p></div></div>'
+  - type: alert_block
+    variant: info
+    content: '<div style="font-family: Arial, sans-serif; color: #333; width: 100%;
+      box-sizing: border-box; padding: 24px; border: 1px solid #e5e7eb;
+      background-color: #f9fafb; border-radius: 8px; line-height: 1.6;"><h3
+      style="margin-top: 0; margin-bottom: 8px; text-align: center;
+      text-transform: uppercase; font-size: 1.3rem; letter-spacing:
+      1px;">Витяг</h3><p style="text-align: center; font-weight: 600;
+      margin-top: 0; margin-bottom: 16px;">з протоколу № 3 засідання
+      атестаційної комісії<br>Гімназії «ПРОСВІТ» Лубенської міської ради
+      Лубенського району Полтавської області</p><p style="text-align: right;
+      font-weight: 600; margin-bottom: 24px; padding-bottom: 12px;
+      border-bottom: 2px solid #d1d5db;">«18» грудня 2026 року</p><p
+      style="font-weight: 700; font-size: 1.1rem; text-transform: uppercase;
+      margin-bottom: 16px; color: #111827;">Вирішили:</p><div
+      style="padding-left: 16px; border-left: 3px solid #0056b3;"><p
+      style="margin-top: 0; margin-bottom: 8px;"><strong style="color:
+      #0056b3;">1.1.</strong> Затвердити окремий список педагогічних
+      працівників, які підлягають позачерговій атестації у 2027 році:</p><ul
+      style="margin-top: 0; margin-bottom: 16px; padding-left:
+      20px;"><li>Наталенко Роман Володимирович – учитель фізичної
+      культури;</li><li>Векленко Ірина Іванівна – учитель
+      математики;</li><li>Зінковська Інна В’ячеславівна – учитель початкових
+      класів;</li><li>Клименко Юлія Миколаївна – учитель іноземної мови
+      (англійська);</li><li>Півторак Валентина Василівна – учитель
+      мистецтва;</li><li>Кулаков Артем Миколайович – учитель
+      географії;</li><li>Демчук Ярослав Михайлович – учитель
+      географії;</li><li>Маркович Наталія Георгіївна – учитель української мови
+      і літератури;</li><li>Шведенко Владислав Григорович – учитель
+      інформатики.</li></ul><p style="margin-top: 0; margin-bottom:
+      16px;"><strong style="color: #0056b3;">2.1.</strong> Визначити строки
+      проведення позачергової атестації педагогічних працівників <strong>з
+      21.12.2026 р. по 01.04.2027 р.</strong></p><p style="margin-top: 0;
+      margin-bottom: 8px;"><strong style="color: #0056b3;">3.1.</strong> Внести
+      зміни до графіка засідань атестаційної комісії:</p><ul style="margin-top:
+      0; margin-bottom: 0; padding-left: 20px;"><li>ІV засідання –
+      <strong>22.01.2027 р.</strong></li><li>V засідання – <strong>01.04.2027
+      р.</strong></li></ul></div></div>'
   - type: document_links
     category_title: 📋 Протоколи та документи
     documents:
@@ -145,5 +184,8 @@ blocks:
         url: https://drive.google.com/file/d/1bb9ci1gnuFZUIjccc9iu1OWLUYbnWPBe/view?usp=sharing
       - icon: 📄
         title: Протокол №2
+        url: https://drive.google.com/file/d/1jT3BuUJcvG8akFFy-mypp8IRuWuInVdq/view?usp=sharing
+      - icon: 📄
+        title: Протокол №3
         url: https://drive.google.com/file/d/1jT3BuUJcvG8akFFy-mypp8IRuWuInVdq/view?usp=sharing
 ---
